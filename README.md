@@ -1,9 +1,10 @@
 # ichava/icon-sets-iconoir
 
-[![Packagist](https://img.shields.io/packagist/v/ichava/icon-sets-iconoir)](https://packagist.org/packages/ichava/icon-sets-iconoir)
 [![Tests](https://github.com/ichava/icon-sets-iconoir/actions/workflows/tests.yml/badge.svg)](https://github.com/ichava/icon-sets-iconoir/actions/workflows/tests.yml)
 [![Static analysis](https://github.com/ichava/icon-sets-iconoir/actions/workflows/code-quality.yml/badge.svg)](https://github.com/ichava/icon-sets-iconoir/actions/workflows/code-quality.yml)
 [![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+No registry badge: `ichava/icon-sets-iconoir` is not on Packagist, and installs come from the GitHub tags.
 
 > Iconoir for the Ichava Laravel icon ecosystem: 1,671 SVGs across `regular` (1,383) and `solid` (288), vendored from `iconoir`.
 
